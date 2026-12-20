@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="500" height="700" viewBox="0 0 500 700">
+  <defs>
+    <linearGradient id="background" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#29202a"/>
+      <stop offset=".48" stop-color="#8f382e"/>
+      <stop offset="1" stop-color="#161821"/>
+    </linearGradient>
+    <radialGradient id="glow">
+      <stop stop-color="#ffcf83" stop-opacity=".85"/>
+      <stop offset="1" stop-color="#ffcf83" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="500" height="700" fill="url(#background)"/>
+  <circle cx="250" cy="270" r="220" fill="url(#glow)" opacity=".55"/>
+  <path d="M0 470L120 355L188 430L254 310L330 420L402 340L500 445V700H0Z" fill="#141820" opacity=".9"/>
+  <path d="M73 525L250 385L426 525" fill="none" stroke="#f3c68a" stroke-width="5" opacity=".65"/>
+  <text x="250" y="630" text-anchor="middle" fill="#fff5e8" font-family="Arial,sans-serif" font-size="24" font-weight="700" letter-spacing="3">SAMPLE LISTING</text>
+</svg>

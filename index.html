@@ -18,13 +18,13 @@
         <div class="modal-heading">
           <span class="section-kicker">Movie Magic</span>
           <h2 id="bookingTitle">Avengers: Doomsday</h2>
-          <p>SV CinePlex (DR Mahal) · 3D / 4K Dolby Atmos</p>
+          <p id="bookingCinema">SV CinePlex (DR Mahal) · 3D / 4K Dolby Atmos</p>
         </div>
         <div class="demo-banner">DEMO BOOKING — NO PAYMENT WILL BE TAKEN</div>
         <div class="modal-cinema-options">
           <span class="booking-label">Cinema</span>
           <div class="cinema-choice-row">
-            <button class="cinema-choice active" type="button">
+            <button class="cinema-choice active" id="bookingCinemaChoice" type="button">
               SV CinePlex
               <small>Ashok Nagar</small>
             </button>
@@ -60,8 +60,8 @@
           <h2>Confirm your seats</h2>
         </div>
         <div class="review-panel">
-          <div><span>Movie</span><strong>Avengers: Doomsday</strong></div>
-          <div><span>Cinema</span><strong>SV CinePlex (DR Mahal)</strong></div>
+          <div><span>Movie</span><strong id="reviewMovie">Avengers: Doomsday</strong></div>
+          <div><span>Cinema</span><strong id="reviewCinema">SV CinePlex (DR Mahal)</strong></div>
           <div><span>Show time</span><strong id="reviewTime">10:30 AM</strong></div>
           <div><span>Seats</span><strong id="reviewSeats"></strong></div>
           <div><span>Total</span><strong id="reviewTotal"></strong></div>
@@ -81,6 +81,30 @@
           <b id="confirmationCode"></b>
         </div>
         <button class="continue-button" id="finishBooking" type="button">Done</button>
+      </div>
+    </section>
+  </div>
+  <div class="modal-backdrop" id="accountBackdrop" hidden>
+    <section class="booking-modal account-modal" role="dialog" aria-modal="true" aria-labelledby="accountTitle">
+      <button class="modal-close" id="closeAccount" aria-label="Close account">&times;</button>
+      <div class="modal-heading">
+        <span class="section-kicker">Movie Magic</span>
+        <h2 id="accountTitle">Create your account</h2>
+        <p id="accountSubtitle">Sign up to keep your movie nights in one place.</p>
+      </div>
+      <div class="demo-banner">DEMO MOVIE LISTINGS · ACCOUNTS ARE SAVED ON THIS SERVER</div>
+      <form id="accountForm" class="account-form">
+        <label id="nameField">Name<input name="name" autocomplete="name" maxlength="80" required></label>
+        <label>Email<input name="email" type="email" autocomplete="email" maxlength="254" required></label>
+        <label>Password<input name="password" type="password" autocomplete="new-password" minlength="10" maxlength="128" required></label>
+        <p class="account-error" id="accountError" role="alert" hidden></p>
+        <button class="continue-button" id="accountSubmit" type="submit">Create account</button>
+      </form>
+      <p class="account-switch"><span id="accountSwitchText">Already have an account?</span> <button id="accountSwitch" type="button">Sign in</button></p>
+      <div id="signedInPanel" hidden>
+        <p id="signedInGreeting"></p>
+        <p class="account-error" id="signedInError" role="alert" hidden></p>
+        <button class="continue-button" id="signOut" type="button">Sign out</button>
       </div>
     </section>
   </div>
