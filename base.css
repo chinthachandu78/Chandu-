@@ -1,0 +1,13 @@
+@charset "utf-8";
+
+:root { font-family: "DM Sans", sans-serif; color: rgb(27, 26, 32); background: rgb(247, 245, 242); font-synthesis: none; text-rendering: optimizelegibility; -webkit-font-smoothing: antialiased; }
+
+* { box-sizing: border-box; }
+
+body { margin: 0px; min-width: 320px; min-height: 100vh; }
+
+button, input { font: inherit; }
+
+button { cursor: pointer; }
+
+[hidden] { display: none !important; }
